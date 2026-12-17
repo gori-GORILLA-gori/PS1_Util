@@ -3,7 +3,7 @@
 
 ## Add-Path.ps1
 ディレクトリをPATHに追加します
-### パターン1:現代のフォルダをPATHに追加する
+### パターン1:現在のフォルダをPATHに追加する
 ```PowerShell
 .\Add-Path.ps1
 ```
